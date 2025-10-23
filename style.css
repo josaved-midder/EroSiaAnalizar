@@ -1,0 +1,28 @@
+:root {
+  --naranja: #f59e0b;
+  --morado: #6b21a8;
+  --claro: #fff7f1;
+  --oscuro: #2d0c3a;
+}
+
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:var(--claro); color:#000; margin:0; padding:0}
+header{background:linear-gradient(120deg,#fa709a,#fee140); padding:3rem 1rem; text-align:center; color:#fff; border-bottom:5px solid #fdbb2d}
+header h1{font-size:3rem; margin-bottom:0.5rem}
+header p{font-size:1.2rem}
+
+nav{background:linear-gradient(120deg,var(--oscuro),var(--morado)); padding:12px 20px; box-shadow:0 2px 5px rgba(0,0,0,0.12)}
+nav ul{list-style:none; display:flex; justify-content:center; gap:25px; margin:0; padding:0}
+nav ul li a{color:#fff; text-decoration:none; font-weight:600; font-size:1.05rem; padding:8px 14px; border-radius:8px; display:flex; align-items:center; gap:8px}
+nav ul li a:hover{background-color:rgba(255,255,255,0.06)}
+
+.card{background:#fff; padding:18px; border-radius:10px; max-width:1000px; margin:18px auto}
+.table{width:100%; border-collapse:collapse}
+th,td{padding:8px; border-bottom:1px solid #eee; text-align:left}
+.small{font-size:0.9rem; color:#666}
+.respuesta{background:#2b8a3e; color:#fff; padding:6px 10px; border-radius:6px; text-decoration:none}
+.no{color:#999}
+
+footer{background:#470672; color:#dbdbdb; text-align:center; padding:2rem 1rem}
+
+@media (max-width:800px){ header h1{font-size:2rem} nav ul{gap:12px; flex-wrap:wrap} }
